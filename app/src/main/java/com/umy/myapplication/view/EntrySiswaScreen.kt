@@ -27,11 +27,11 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.umy.myapplication.R
 import com.umy.myapplication.uicontroller.SiswaTopAppBar
 import com.umy.myapplication.uicontroller.route.DestinasiEntry
-import com.umy.myapplication.viewmodel.DetailSiswa
 import com.umy.myapplication.viewmodel.EntryViewModel
-import com.umy.myapplication.viewmodel.UIStateSiswa
 import com.umy.myapplication.viewmodel.provider.PenyediaViewModel
 import kotlinx.coroutines.launch
+import com.umy.myapplication.modeldata.DetailSiswa
+import com.umy.myapplication.modeldata.UIStateSiswa
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
