@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+dimen padding_extra_large
+dimen padding_large
+dimen padding_medium
+dimen padding_small
+drawable loading_img
+string alamat
+string app_name
+string attention
+string back
+string btn_submit
+string delete
+string detail_siswa
+string edit_siswa
+string entry_siswa
+string gagal
+string loading
+string loading_failed
+string nama
+string no
+string required_field
+string retry
+string tanya
+string telpon
+string yes
+style Theme.MyApplication

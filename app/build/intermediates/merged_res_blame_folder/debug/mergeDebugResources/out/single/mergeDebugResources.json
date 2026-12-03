@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.umy.myapplication.app-debug-40:/drawable_loading_img.xml.flat",
+        "source": "com.umy.myapplication.app-main-42:/drawable/loading_img.xml"
+    }
+]
